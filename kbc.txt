@@ -1,0 +1,105 @@
+Which language is used for Android app development?
+Python
+Java
+C++
+Ruby
+2
+1000
+Who is known as the Father of Computers?
+Alan Turing
+Charles Babbage
+Bill Gates
+Steve Jobs
+2
+2000
+Which keyword is used to define a function in Python?
+func
+define
+def
+function
+3
+3000
+What does CPU stand for?
+Central Process Unit
+Central Processing Unit
+Computer Personal Unit
+Control Processing Unit
+2
+5000
+Who developed the Python programming language?
+Google
+Microsoft
+CWI
+Facebook
+3
+10000
+Which data type is immutable in Python?
+List
+Set
+Dictionary
+Tuple
+4
+20000
+Which symbol is used for comments in Python?
+//
+/* */
+*(
+()
+2
+40000
+Which planet is known as the Red Planet?
+Earth
+Mars
+Jupiter
+Venus
+2
+80000
+What is the full form of RAM?
+Read Access Memory
+Random Access Memory
+Rapid Access Memory
+Run Access Memory
+2
+160000
+Which gas is most abundant in the Earth’s atmosphere?
+Oxygen
+Hydrogen
+Nitrogen
+Carbon Dioxide
+3
+320000
+Which keyword is used to create a class in Python?
+class
+def
+struct
+object
+1
+640000
+Who wrote the National Anthem of India?
+Bankim Chandra Chatterjee
+Rabindranath Tagore
+Subhash Chandra Bose
+Sarojini Naidu
+2
+1250000
+Which is the smallest prime number?
+0
+1
+2
+3
+3
+2500000
+Which Indian city is known as the Silicon Valley of India?
+Mumbai
+Hyderabad
+Bengaluru
+Chennai
+3
+5000000
+Which device is used to input text into a computer?
+Monitor
+Printer
+Keyboard
+Speaker
+3
+10000000
